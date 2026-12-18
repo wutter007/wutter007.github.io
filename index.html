@@ -1,50 +1,54 @@
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ครูยุทธนา พลศรีดา | โรงเรียนบ้านคูสะคาม</title>
+<title>ห้องเรียนออนไลน์ ครูยุทธนา พลศรีดา</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;font-family:'Sarabun','Kanit',Tahoma,sans-serif}
-body{margin:0;background:#f1f5ff;color:#1e293b}
-header{background:linear-gradient(120deg,#1d4ed8,#7c3aed);color:#fff;text-align:center;padding:56px 16px 44px}
-.avatar{width:110px;height:110px;border-radius:50%;background:#fff;color:#6d28d9;font-size:52px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
-header h1{margin:0;font-size:36px}header p{margin:8px 0 0;font-size:18px;opacity:.95}
-nav{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08);text-align:center;padding:12px;position:sticky;top:0}
-nav a{color:#3730a3;text-decoration:none;font-weight:700;margin:0 14px}
-main{max-width:960px;margin:0 auto;padding:26px 16px 40px}
-h2{color:#3730a3}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(60,40,160,.10)}
-.card .icon{font-size:44px}.card h3{margin:10px 0 6px}.card p{line-height:1.65;color:#475569}
-.btn{display:inline-block;background:#6d28d9;color:#fff;text-decoration:none;border-radius:10px;padding:10px 18px;font-weight:700}
-.about{background:#fff;border-radius:18px;padding:24px;line-height:1.8;box-shadow:0 6px 24px rgba(60,40,160,.10)}
-footer{text-align:center;padding:22px;color:#64748b}
+*{box-sizing:border-box;margin:0}body{font-family:Kanit,sans-serif;background:#f4f7ff;color:#1c2b4a;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(30,60,140,.08)}
+.logo{font-weight:800;font-size:20px}.logo span{color:#ff5a52}
+.hero{position:relative;padding:70px 5vw 90px;text-align:center;color:#fff;background:linear-gradient(135deg,#4a6cf7,#7b4ff2 55%,#ff5a8a);overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.14)}
+.hero:before{width:340px;height:340px;top:-140px;left:-80px}.hero:after{width:260px;height:260px;bottom:-130px;right:-40px}
+.badge{display:inline-block;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.5);padding:6px 18px;border-radius:999px;font-size:15px}
+.hero h1{font-size:clamp(38px,7vw,68px);font-weight:800;line-height:1.15;margin:18px 0 8px;text-shadow:0 4px 24px rgba(0,0,0,.18)}
+.hero p{font-size:clamp(17px,2.5vw,22px);font-weight:300;opacity:.95}
+.teacher{margin-top:26px;display:inline-flex;gap:12px;align-items:center;background:rgba(255,255,255,.16);padding:10px 22px 10px 10px;border-radius:999px}
+.avatar{width:48px;height:48px;border-radius:50%;background:#ffd54f;display:grid;place-items:center;font-size:26px}
+.teacher b{display:block;text-align:left;font-size:17px}.teacher small{display:block;text-align:left;opacity:.9}
+main{max-width:1120px;margin:-46px auto 0;padding:0 20px 60px;position:relative;z-index:2}
+h2.sec{font-size:28px;margin:44px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 14px 36px rgba(30,60,140,.12);transition:.25s}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(30,60,140,.2)}
+.cover{height:150px;display:grid;place-items:center;font-size:72px;color:#fff;position:relative}
+.c1{background:linear-gradient(135deg,#ff8a3d,#ff5a52)}.c2{background:linear-gradient(135deg,#26c6da,#4a6cf7)}.c3{background:linear-gradient(135deg,#ab47bc,#7b4ff2)}
+.tag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:#1c2b4a;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.body{padding:22px 24px 26px}.body h3{font-size:25px;margin-bottom:6px}.body p{color:#5a6b8c;line-height:1.65;min-height:54px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}.meta span{background:#eef2ff;color:#4a6cf7;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.btn{display:block;text-align:center;text-decoration:none;background:linear-gradient(90deg,#ff8a3d,#ff5a52);color:#fff;font-weight:800;font-size:19px;padding:14px;border-radius:16px;box-shadow:0 8px 20px rgba(255,90,82,.35);transition:.2s}
+.btn:hover{filter:brightness(1.06);transform:scale(1.02)}
+.btn.off{background:#e3e8f5;color:#8a97b5;box-shadow:none;pointer-events:none}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.feat div{background:#fff;border-radius:20px;padding:22px;text-align:center;box-shadow:0 8px 24px rgba(30,60,140,.08)}
+.feat .ic{font-size:38px}.feat b{display:block;margin:8px 0 4px;font-size:18px}.feat p{color:#5a6b8c;font-size:15px;line-height:1.55}
+footer{text-align:center;padding:34px 20px;background:#16233f;color:#c7d2ea}footer b{color:#fff}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}.float{animation:float 3s ease-in-out infinite;display:inline-block}.subjects{margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}.subjects span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);padding:8px 18px;border-radius:999px;font-weight:600;font-size:16px;backdrop-filter:blur(6px)}
 </style></head><body>
-<header>
-<div class="avatar">👨‍🏫</div>
-<h1>นายยุทธนา พลศรีดา</h1>
-<p>ครูโรงเรียนบ้านคูสะคาม</p>
-<p>สำนักงานเขตพื้นที่การศึกษาประถมศึกษาสกลนคร เขต 3</p>
-</header>
-<nav><a href="#about">เกี่ยวกับครู</a><a href="#media">สื่อการสอน</a><a href="#works">ผลงาน</a><a href="#contact">ติดต่อ</a></nav>
+<nav><div class="logo">🎒 ห้องเรียน<span>ออนไลน์</span></div><div>ครูยุทธนา</div></nav>
+<header class="hero"><span class="badge">✨ สื่อการสอนออนไลน์ ทุกวิชา</span>
+<h1>ห้องเรียนออนไลน์<br>เรียนสนุก เข้าใจง่าย <span class="float">🚀</span></h1>
+<p>รวมบทเรียนโต้ตอบทุกวิชา กดเล่น กดตอบ เห็นภาพจริงทุกขั้นตอน</p>
+<div class="subjects"><span>📐 คณิตศาสตร์</span><span>🔬 วิทยาศาสตร์</span><span>📖 ภาษาไทย</span><span>🔤 ภาษาอังกฤษ</span><span>🌏 สังคมศึกษา</span><span>🎨 ศิลปะ</span></div>
+<div class="teacher"><div class="avatar">👨‍🏫</div><div><b>นายยุทธนา พลศรีดา</b><small>ครูโรงเรียนบ้านคูสะคาม สพป.สกลนคร เขต 3</small></div></div></header>
 <main>
-<h2 id="about">เกี่ยวกับครู</h2>
-<div class="about">สวัสดีครับ ผมครูยุทธนา พลศรีดา ครูโรงเรียนบ้านคูสะคาม เว็บไซต์นี้จัดทำขึ้นเพื่อรวบรวมสื่อการเรียนการสอน กิจกรรม และผลงานต่าง ๆ สำหรับนักเรียนและผู้ปกครองครับ</div>
-
-<h2 id="media">สื่อการเรียนการสอน</h2>
-<div class="grid">
-<div class="card"><div class="icon">📐</div><h3>บทที่ 8 มุม</h3><p>คณิตศาสตร์ ป.4 เรียนเรื่องระนาบ จุด เส้นตรง รังสี ชนิดของมุม การวัดมุมด้วยโพรแทรกเตอร์ และการสร้างมุม พร้อมแบบทดสอบท้ายบท</p><a class="btn" href="https://wutter007.github.io/bot8-mum.html">เข้าเรียน</a></div>
-<div class="card"><div class="icon">🧮</div><h3>เกมคิดเลขเร็ว</h3><p>ฝึกคิดเลขเร็วตามเกณฑ์ศิลปหัตถกรรมนักเรียน จับเวลาข้อละ 30 วินาที สุ่มเลขโดดและผลลัพธ์เป้าหมายให้อัตโนมัติ</p><a class="btn" href="#">เข้าเล่นเกม</a></div>
-<div class="card"><div class="icon">📚</div><h3>บทเรียนอื่น ๆ</h3><p>พื้นที่สำหรับเพิ่มบทเรียนวิชาคณิตศาสตร์และวิชาอื่น ๆ ในอนาคต</p><a class="btn" href="#">เร็ว ๆ นี้</a></div>
+<h2 class="sec">📚 บทเรียนของเรา</h2>
+<div class="grid"><section class="card"><div class="cover" style="background:linear-gradient(135deg,#4a6cf7,#26c6da)"><span class="tag">บทที่ 1</span>🔢</div><div class="body"><h3>จำนวนนับที่มากกว่า 100,000</h3><p>6 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>6 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot1.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#26a69a,#66bb6a)"><span class="tag">บทที่ 2</span>➕</div><div class="body"><h3>การบวกและการลบจำนวนนับที่มากกว่า 100,000</h3><p>7 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>7 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot2.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#7b4ff2,#ab47bc)"><span class="tag">บทที่ 3</span>✖️</div><div class="body"><h3>การคูณและการหารจำนวนนับ</h3><p>7 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>7 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot3.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#ef5350,#ff8a3d)"><span class="tag">บทที่ 4</span>🧮</div><div class="body"><h3>การบวก ลบ คูณ หารจำนวนนับ</h3><p>6 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>6 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot4.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#ffa726,#ffca28)"><span class="tag">บทที่ 5</span>⏰</div><div class="body"><h3>เวลา</h3><p>7 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>7 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot5.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#ec407a,#ff5a8a)"><span class="tag">บทที่ 6</span>🍕</div><div class="body"><h3>เศษส่วน</h3><p>8 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>8 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot6.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#5c6bc0,#42a5f5)"><span class="tag">บทที่ 7</span>🔟</div><div class="body"><h3>ทศนิยม</h3><p>7 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>7 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot7.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#ff8a3d,#ff5a52)"><span class="tag">บทที่ 8</span>📐</div><div class="body"><h3>มุม</h3><p>7 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>7 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot8-mum.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#26c6da,#4a6cf7)"><span class="tag">บทที่ 9</span>⬜</div><div class="body"><h3>รูปสี่เหลี่ยมมุมฉาก</h3><p>7 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>7 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot9.html">▶ เข้าเรียนเลย</a></div></section><section class="card"><div class="cover" style="background:linear-gradient(135deg,#66bb6a,#26a69a)"><span class="tag">บทที่ 10</span>📊</div><div class="body"><h3>การนำเสนอข้อมูล</h3><p>5 หัวข้อ กดเข้าเรียนและทำเครื่องหมายเมื่อเรียนจบแต่ละหัวข้อ</p><div class="meta"><span>คณิตศาสตร์ ป.4</span><span>5 หัวข้อ</span></div><a class="btn" href="https://wutter007.github.io/bot10.html">▶ เข้าเรียนเลย</a></div></section></div><h2 class="sec">💡 เรียนที่นี่ดียังไง</h2>
+<div class="feat">
+<div><div class="ic">🖱️</div><b>กดเล่นได้จริง</b><p>ลากหมุนมุม วัดมุมเอง เห็นผลทันที</p></div>
+<div><div class="ic">🎨</div><b>ภาพสีสดใส</b><p>ตัวหนังสือใหญ่ อ่านง่าย สบายตา</p></div>
+<div><div class="ic">📱</div><b>เรียนได้ทุกเครื่อง</b><p>มือถือ แท็บเล็ต คอมพิวเตอร์ เปิดได้หมด</p></div>
+<div><div class="ic">🏆</div><b>ฝึกจนเก่ง</b><p>มีแบบฝึกท้ายบท เช็กความเข้าใจ</p></div>
 </div>
-
-<h2 id="works">ผลงานและกิจกรรม</h2>
-<div class="grid">
-<div class="card"><div class="icon">🏆</div><h3>ผลงานนักเรียน</h3><p>รวบรวมผลงานและรางวัลของนักเรียนโรงเรียนบ้านคูสะคาม</p></div>
-<div class="card"><div class="icon">🎓</div><h3>การพัฒนาตนเอง</h3><p>การอบรมและพัฒนาวิชาชีพครู</p></div>
-<div class="card"><div class="icon">📸</div><h3>ภาพกิจกรรม</h3><p>ภาพกิจกรรมในชั้นเรียนและกิจกรรมของโรงเรียน</p></div>
-</div>
-
-<h2 id="contact">ติดต่อ</h2>
-<div class="about">โรงเรียนบ้านคูสะคาม ต.คูสะคาม อ.วานรนิวาส จ.สกลนคร<br>สังกัดสำนักงานเขตพื้นที่การศึกษาประถมศึกษาสกลนคร เขต 3</div>
 </main>
-<footer>จัดทำโดย นายยุทธนา พลศรีดา • โรงเรียนบ้านคูสะคาม • สพป.สกลนคร เขต 3</footer>
+<footer><b>ห้องเรียนออนไลน์</b> โดย นายยุทธนา พลศรีดา<br>โรงเรียนบ้านคูสะคาม สพป.สกลนคร เขต 3</footer>
 </body></html>
